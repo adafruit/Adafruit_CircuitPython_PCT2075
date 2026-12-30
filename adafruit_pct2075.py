@@ -172,7 +172,7 @@ class PCT2075:
 
     @faults_to_alert.setter
     def faults_to_alert(self, value: int) -> None:
-        if value > 4 or value < 1:
+        if value > FaultCount.FAULT_6 or value < FaultCount.FAULT_1:
             raise ValueError("faults_to_alert must be an adafruit_pct2075.FaultCount")
         self._fault_queue_length = value
 
